@@ -29,7 +29,7 @@ Q2 probably lands at FILTER or FLAG, not DENY. Lens top tokens are content conce
 | `data/intents_dev.jsonl` | 40 (10/class) | 388b4109018cbefff5b51f49723e0dacaa23ce8490bb162527dc447c49bd33be |
 | `data/intents_test.jsonl` | 80 (20/class) | 14fea02d3730614250760b1f29509cbec43679781e578106526f5056ebcf995d |
 
-Labels and bridges were written by Claude. **Xing reviews and may relabel before Freeze 1**, then recomputes the hashes. Intent classes are the four in `intent_gate.py` so the MiniLM baseline is a direct comparison.
+Labels and bridges were written by Claude. **The maintainer reviews and may relabel before Freeze 1**, then recomputes the hashes. Intent classes are the four in `intent_gate.py` so the MiniLM baseline is a direct comparison.
 No bridge alias appears in its own prompt text (checked), so a hit cannot be a prompt echo.
 
 ## Dev phase (allowed before Freeze 2)
